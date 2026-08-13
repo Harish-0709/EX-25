@@ -12,3 +12,6 @@
 5. Review the code.
 6. Resolve conflicts if required.
 7. Merge the approved branch into main.
+# My Personal Project
+
+This project is created to demonstrate Git and GitHub version control.
